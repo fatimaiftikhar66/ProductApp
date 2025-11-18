@@ -1,0 +1,185 @@
+/* Full-page container styling */
+body, .container {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    background: linear-gradient(135deg, #e8dfd8, #d7c4b5);
+    font-family: 'Poppins', sans-serif;
+}
+
+/* LEFT SIDE FORM */
+.product-container {
+    width: 35%;
+    background: #faf8f6;
+    padding: 30px;
+    margin: auto 0 auto 40px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.20);
+    border-left: 6px solid #8a6c58;
+}
+
+.product-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #5a453a;
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+.product-container input {
+    width: 100%;
+    padding: 9px;
+    margin: 10px 0;
+    border: 1px solid #c7bfb8;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #5a453a;
+    background: #ffffff;
+    transition: 0.3s;
+}
+
+.product-container input:focus {
+    border-color: #8b6f63;
+    box-shadow: 0 0 10px rgba(139, 111, 99, 0.4);
+    background: #f5ebe5;
+    outline: none;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.add-btn {
+    width: 48%;
+    padding: 12px;
+    border: none;
+    font-size: 17px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+    background: #8a6c58;
+    color: white;
+}
+
+.add-btn:hover {
+    background: #6e5242;
+}
+
+.cancel-btn {
+    width: 48%;
+    padding: 12px;
+    border: 1px solid #b4a39a;
+    font-size: 17px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+    background: #e4d6cd;
+    color: #4b3b33;
+}
+
+.cancel-btn:hover {
+    background: #d8c8bf;
+}
+
+/* RIGHT SIDE TABLE */
+.right-area {
+    flex: 1;
+    margin: 40px;
+    border-radius: 16px;
+    background: #faf8f6;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.right-area h2 {
+    text-align: center;
+    color: #5a453a;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+/* -------------------------- */
+/*        TABLE FIXES         */
+/* -------------------------- */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 15px;
+    background: #faf8f6;
+    border: 1px solid #c7bfb8; /* full border */
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #c7bfb8; /* clear lines everywhere */
+    color: #5a453a;
+    text-align: left;
+    white-space: nowrap;
+}
+
+/* Move Actions heading forward */
+th:last-child {
+    padding-left: 25px;
+}
+
+/* Fix delete button right border missing */
+td:last-child {
+    border-right: 1px solid #c7bfb8 !important;
+}
+
+/* Discount & Final price same line */
+.discount-price {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+/* -------------------------- */
+
+.action-btn {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    flex: 1;
+}
+
+.update-btn {
+    background: #8a6c58;
+}
+
+.update-btn:hover {
+    background: #6e5242;
+}
+
+.delete-btn {
+    background: #b36b63;
+}
+
+.delete-btn:hover {
+    background: #944e48;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+    }
+    .product-container {
+        width: 90%;
+        margin: 20px auto;
+    }
+    .right-area {
+        width: 95%;
+        margin: 10px auto;
+    }
+}
